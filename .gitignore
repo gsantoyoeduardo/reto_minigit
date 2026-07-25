@@ -1,0 +1,7 @@
+minigit.exe
+*.exe
+*.tmp
+*.orig
+*.test
+explicacion.txt
+informacion_manual_minigit.txt
